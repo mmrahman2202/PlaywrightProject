@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-28T10:43:42 EDT" name="MySuite" finished-at="2025-08-28T10:44:16 EDT" duration-ms="33975">
+    <groups>
+    </groups>
+    <test started-at="2025-08-28T10:43:42 EDT" name="PlaywrightAndTestng" finished-at="2025-08-28T10:44:16 EDT" duration-ms="33975">
+      <class name="TestNG_Playwright.PlaywrightAndTestng">
+        <test-method is-config="true" signature="setup()[pri:0, instance:TestNG_Playwright.PlaywrightAndTestng@bdecc21]" started-at="2025-08-28T10:43:42 EDT" name="setup" finished-at="2025-08-28T10:43:50 EDT" duration-ms="7746" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestNG_Playwright.PlaywrightAndTestng@bdecc21]" started-at="2025-08-28T10:43:50 EDT" name="launchBrowser" finished-at="2025-08-28T10:43:53 EDT" duration-ms="3627" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="homePage()[pri:0, instance:TestNG_Playwright.PlaywrightAndTestng@bdecc21]" started-at="2025-08-28T10:43:53 EDT" name="homePage" finished-at="2025-08-28T10:43:53 EDT" duration-ms="76" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- homePage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestNG_Playwright.PlaywrightAndTestng@bdecc21]" started-at="2025-08-28T10:43:53 EDT" name="closeBrowser" finished-at="2025-08-28T10:43:54 EDT" duration-ms="83" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:TestNG_Playwright.PlaywrightAndTestng@bdecc21]" started-at="2025-08-28T10:43:54 EDT" name="launchBrowser" finished-at="2025-08-28T10:43:54 EDT" duration-ms="700" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="loginPage()[pri:0, instance:TestNG_Playwright.PlaywrightAndTestng@bdecc21]" started-at="2025-08-28T10:43:54 EDT" name="loginPage" finished-at="2025-08-28T10:44:06 EDT" duration-ms="11584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestNG_Playwright.PlaywrightAndTestng@bdecc21]" started-at="2025-08-28T10:44:06 EDT" name="closeBrowser" finished-at="2025-08-28T10:44:06 EDT" duration-ms="52" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TestNG_Playwright.PlaywrightAndTestng@bdecc21]" started-at="2025-08-28T10:44:06 EDT" name="teardown" finished-at="2025-08-28T10:44:06 EDT" duration-ms="225" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- TestNG_Playwright.PlaywrightAndTestng -->
+      <class name="webtale.webTableDemo">
+        <test-method is-config="true" signature="setup()[pri:0, instance:webtale.webTableDemo@4f20a5e0]" started-at="2025-08-28T10:44:11 EDT" name="setup" finished-at="2025-08-28T10:44:12 EDT" duration-ms="537" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openBrowserContext()[pri:0, instance:webtale.webTableDemo@4f20a5e0]" started-at="2025-08-28T10:44:12 EDT" name="openBrowserContext" finished-at="2025-08-28T10:44:13 EDT" duration-ms="1636" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowserContext -->
+        <test-method signature="getWebTableData()[pri:0, instance:webtale.webTableDemo@4f20a5e0]" started-at="2025-08-28T10:44:13 EDT" name="getWebTableData" finished-at="2025-08-28T10:44:14 EDT" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getWebTableData -->
+        <test-method is-config="true" signature="closeBrowserContext()[pri:0, instance:webtale.webTableDemo@4f20a5e0]" started-at="2025-08-28T10:44:14 EDT" name="closeBrowserContext" finished-at="2025-08-28T10:44:14 EDT" duration-ms="44" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowserContext -->
+        <test-method is-config="true" signature="openBrowserContext()[pri:0, instance:webtale.webTableDemo@4f20a5e0]" started-at="2025-08-28T10:44:14 EDT" name="openBrowserContext" finished-at="2025-08-28T10:44:15 EDT" duration-ms="1804" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowserContext -->
+        <test-method signature="launchBrowserTest()[pri:0, instance:webtale.webTableDemo@4f20a5e0]" started-at="2025-08-28T10:44:15 EDT" name="launchBrowserTest" finished-at="2025-08-28T10:44:15 EDT" duration-ms="126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowserTest -->
+        <test-method is-config="true" signature="closeBrowserContext()[pri:0, instance:webtale.webTableDemo@4f20a5e0]" started-at="2025-08-28T10:44:15 EDT" name="closeBrowserContext" finished-at="2025-08-28T10:44:16 EDT" duration-ms="52" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowserContext -->
+        <test-method is-config="true" signature="teaedown()[pri:0, instance:webtale.webTableDemo@4f20a5e0]" started-at="2025-08-28T10:44:16 EDT" name="teaedown" finished-at="2025-08-28T10:44:16 EDT" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teaedown -->
+      </class> <!-- webtale.webTableDemo -->
+      <class name="TestNG_Playwright.PracticeSelector">
+        <test-method is-config="true" signature="setup()[pri:0, instance:TestNG_Playwright.PracticeSelector@3a095ec0]" started-at="2025-08-28T10:44:06 EDT" name="setup" finished-at="2025-08-28T10:44:07 EDT" duration-ms="580" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="openBrowserContext()[pri:0, instance:TestNG_Playwright.PracticeSelector@3a095ec0]" started-at="2025-08-28T10:44:07 EDT" name="openBrowserContext" finished-at="2025-08-28T10:44:09 EDT" duration-ms="2021" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowserContext -->
+        <test-method signature="fillData()[pri:0, instance:TestNG_Playwright.PracticeSelector@3a095ec0]" started-at="2025-08-28T10:44:09 EDT" name="fillData" finished-at="2025-08-28T10:44:09 EDT" duration-ms="177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillData -->
+        <test-method is-config="true" signature="closeBrowserContext()[pri:0, instance:TestNG_Playwright.PracticeSelector@3a095ec0]" started-at="2025-08-28T10:44:09 EDT" name="closeBrowserContext" finished-at="2025-08-28T10:44:09 EDT" duration-ms="45" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowserContext -->
+        <test-method is-config="true" signature="openBrowserContext()[pri:0, instance:TestNG_Playwright.PracticeSelector@3a095ec0]" started-at="2025-08-28T10:44:09 EDT" name="openBrowserContext" finished-at="2025-08-28T10:44:11 EDT" duration-ms="2015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowserContext -->
+        <test-method signature="launchBrowserTest()[pri:0, instance:TestNG_Playwright.PracticeSelector@3a095ec0]" started-at="2025-08-28T10:44:11 EDT" name="launchBrowserTest" finished-at="2025-08-28T10:44:11 EDT" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowserTest -->
+        <test-method is-config="true" signature="closeBrowserContext()[pri:0, instance:TestNG_Playwright.PracticeSelector@3a095ec0]" started-at="2025-08-28T10:44:11 EDT" name="closeBrowserContext" finished-at="2025-08-28T10:44:11 EDT" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowserContext -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TestNG_Playwright.PracticeSelector@3a095ec0]" started-at="2025-08-28T10:44:11 EDT" name="teardown" finished-at="2025-08-28T10:44:11 EDT" duration-ms="149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- TestNG_Playwright.PracticeSelector -->
+    </test> <!-- PlaywrightAndTestng -->
+  </suite> <!-- MySuite -->
+</testng-results>

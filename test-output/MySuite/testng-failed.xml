@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [MySuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="PlaywrightAndTestng(failed)">
+    <classes>
+      <class name="TestNG_Playwright.PlaywrightAndTestng">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="loginPage"/>
+          <include name="teardown"/>
+          <include name="setup"/>
+          <include name="closeBrowser"/>
+        </methods>
+      </class> <!-- TestNG_Playwright.PlaywrightAndTestng -->
+    </classes>
+  </test> <!-- PlaywrightAndTestng(failed) -->
+</suite> <!-- Failed suite [MySuite] -->

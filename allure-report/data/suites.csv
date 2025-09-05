@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","11583","loginPage","MySuite","Thu Aug 28 10:43:54 EDT 2025","passed","Thu Aug 28 10:44:06 EDT 2025","TestNG_Playwright.PlaywrightAndTestng","PlaywrightAndTestng","TestNG_Playwright.PlaywrightAndTestng","loginPage"
+"","177","fillData","MySuite","Thu Aug 28 10:44:09 EDT 2025","passed","Thu Aug 28 10:44:09 EDT 2025","TestNG_Playwright.PracticeSelector","PlaywrightAndTestng","TestNG_Playwright.PracticeSelector","fillData"
+"","13","homePage","MySuite","Thu Aug 28 10:43:53 EDT 2025","passed","Thu Aug 28 10:43:53 EDT 2025","TestNG_Playwright.PlaywrightAndTestng","PlaywrightAndTestng","TestNG_Playwright.PlaywrightAndTestng","homePage"
+"","6","launchBrowserTest","MySuite","Thu Aug 28 10:44:11 EDT 2025","passed","Thu Aug 28 10:44:11 EDT 2025","TestNG_Playwright.PracticeSelector","PlaywrightAndTestng","TestNG_Playwright.PracticeSelector","launchBrowserTest"
+"","173","getWebTableData","MySuite","Thu Aug 28 10:44:13 EDT 2025","passed","Thu Aug 28 10:44:14 EDT 2025","webtale.webTableDemo","PlaywrightAndTestng","webtale.webTableDemo","getWebTableData"
+"","123","launchBrowserTest","MySuite","Thu Aug 28 10:44:15 EDT 2025","passed","Thu Aug 28 10:44:15 EDT 2025","webtale.webTableDemo","PlaywrightAndTestng","webtale.webTableDemo","launchBrowserTest"
